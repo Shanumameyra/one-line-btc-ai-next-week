@@ -39,7 +39,8 @@ twist deadpan (agen rugi dua arah lalu menagih "emotional labor"), tanpa pun.
 
 ## Repo / commit
 
-- Commit SHA: 7fe5c1c97496dd74e10c02fa247faecdaf185fbb
+- Commit SHA (pushed): ecca04c535f41e1c0eb264ec5d51fd5e2b199e99
+  (commit final setelah update NOTES ini tercatat di tracker batch29-builders)
 - README: 3 badge live make.fun (bounty, rank, reward) — owner/repo Shanumameyra/one-line-btc-ai-next-week
 - LICENSE: MIT, berisi `SPDX-License-Identifier: MIT`
 - .makefun/owner.json: {"wallet":"8QhbYm7kNGpZ2FsrtVL1unDtK2KE7pcKcfXRfnZKu4jr"}
